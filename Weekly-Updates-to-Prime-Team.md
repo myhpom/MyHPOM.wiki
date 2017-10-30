@@ -16,18 +16,20 @@ This page will keep a running list of weekly reports sent to prime project team.
 * `Capture any items that may impinge on attaining goals, meeting deadlines, etc. and that should be brought to the attention of sponsor.`
 * 
 
-# Status report, week ending 29 September 2017
-## Meetings and related events:
-* 
-## MyHPOM activities:
-* 
-* 
-## Plans for next week:
-* 
-* 
-## Issues:
+#Status report, period ending 27 October 2017
+##Meetings and related events:
+* None to report.
+##MyHPOM activities:
+* Developed list of changes and updates for next iteration
+* Migrated items into GitHub issue tracking
+* Began discussions with developer and manager regarding creating a production release
+* Requested wording inputs from project directors, e.g. info button wording, basic profile info and text
+* Requested update on target deadline date for Duke Endowment
+##Plans for next week:
+* Ramp up implementation of next set of updates
+* Meet with project directors
+##Issues:
 * None identified at this time.
-* 
 
 # Status report, week ending 22 September 2017
 ## Meetings and related events:
