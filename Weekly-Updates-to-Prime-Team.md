@@ -18,17 +18,21 @@ This page will keep a running list of weekly reports sent to prime project team.
 
 # Status report, week ending 3 November 2017
 ## Meetings and related events:
-* 2 November 2017, telecon with project directors discussed funding and networking updates, target deadlines, priorities, and communications
-* 
+* 2 November 2017, Telecon with 
+    * Attendees: Cathy Sevier and David Sevier (Project Directors), Ray I, Chris L
+    * Discussed funding and networking updates, target deadlines, priorities, and communication* 
 ## MyHPOM activities:
-* Prep for 2 November 2017 telecon, updating issues list
-* 
+* Preparation for 2 November 2017 telecon 
+* Continued to process issues list and update GitHub
+* Started Slack channel for RENCI project staff to facilitate internal communications and information sharing
 ## Plans for next week:
-* Update issue list with prioritization
+* Update issue list with additional prioritization
 * Add additional issues for tracking related to the November priorities
+* Project Directors, Cathy and David Sevier, will provide requested feedback
+* Set up conversation asap with Project Directors to go over Resource page and Networks pages, clarify language, and general flow
 ## Issues:
-* `Capture any items that may impinge on attaining goals, meeting deadlines, etc. and that should be brought to the attention of sponsor.`
-* 
+* Continue to improve communications with Project Directors
+* Manage end of November deadlines
 
 # Status report, period ending 27 October 2017
 
