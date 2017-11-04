@@ -16,6 +16,20 @@ This page will keep a running list of weekly reports sent to prime project team.
 * `Capture any items that may impinge on attaining goals, meeting deadlines, etc. and that should be brought to the attention of sponsor.`
 * 
 
+# Status report, week ending 3 November 2017
+## Meetings and related events:
+* 2 November 2017, telecon with project directors discussed funding and networking updates, target deadlines, priorities, and communications
+* 
+## MyHPOM activities:
+* Prep for 2 November 2017 telecon, updating issues list
+* 
+## Plans for next week:
+* Update issue list with prioritization
+* Add additional issues for tracking related to the November priorities
+## Issues:
+* `Capture any items that may impinge on attaining goals, meeting deadlines, etc. and that should be brought to the attention of sponsor.`
+* 
+
 # Status report, period ending 27 October 2017
 
 ## Meetings and related events:
