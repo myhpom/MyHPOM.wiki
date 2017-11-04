@@ -24,6 +24,7 @@ This page will keep a running list of weekly reports sent to prime project team.
 ## MyHPOM activities:
 * Preparation for 2 November 2017 telecon 
 * Continued to process issues list and update GitHub
+* Provided RENCI staff with additional project context/background to help show the vision and high-level development pathway for the overall project
 * Started Slack channel for RENCI project staff to facilitate internal communications and information sharing
 ## Plans for next week:
 * Update issue list with additional prioritization
