@@ -2,4 +2,4 @@ The following graphic provides something of a schematic both of functionality, p
 
 This schematic was created by the Seviers and shared as part of discussions in November.
 
-![MyHPOM schematic](https://www.dropbox.com/s/zg8na6yrpgjg0wv/MyHPOM_schematic.png?dl=0)
+![MyHPOM schematic](https://www.dropbox.com/s/pq7togbbx0wpmvn/MyHPOM_schematic.jpg?dl=0)
