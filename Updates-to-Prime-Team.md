@@ -16,6 +16,11 @@ This page will keep a running list of weekly reports sent to prime project team.
 * `Capture any items that may impinge on attaining goals, meeting deadlines, etc. and that should be brought to the attention of sponsor.`
 * 
 
+#Meetings to Add
+## Tag-up w/Sevier (20180125)
+## Meeting with TCC CEO (20180108)
+## AGU call w/Vynca (12/2017)
+
 # Status report, week ending 3 November 2017
 ## Meetings and related events:
 * 2 November 2017, Telecon with 
